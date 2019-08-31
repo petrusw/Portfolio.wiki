@@ -2,7 +2,7 @@ Welcome to the Petrus-Games wiki!
 Here are the games i worked on.
 
 # Mecha.IO (with TeamSix) 2019
-  ![mim](https://img.itch.zone/aW1nLzI0NDM0OTkuanBn/original/Tumz0y.jpg])
+  ![mechimage](https://img.itch.zone/aW1hZ2UvNDc1NzQzLzI0NDM0NjguanBn/347x500/v8%2FOaw.jpg)
   * Online Multiplayer 
   * Vr
   * Cross Platform
