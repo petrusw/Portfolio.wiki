@@ -1,33 +1,44 @@
 Welcome to the Petrus-Games wiki!
 Here are the games i worked on.
 
-# Mecha.IO (with TeamSix) 2019
+# Mecha.IO (with TeamSix) 
   ![mechimage](https://img.itch.zone/aW1hZ2UvNDc1NzQzLzI0NDM0NjguanBn/347x500/v8%2FOaw.jpg)
+  * 2019
   * Online Multiplayer 
   * Vr
   * Cross Platform
   * Work in progress/Prototype
   * made in two weeks
   * [MechaIO ](https://petrus.itch.io/mechaio) 
-# TrumpHunt (with F4) 2019
+# TrumpHunt (with F4) 
   ![thimage](https://img.itch.zone/aW1nLzIzNzYyNDYucG5n/original/ADmUiA.png)
+  * 2019
   * Gamejam game/prototype
   * ported to VR Google Cardboard
   * made in 2 days
   * [TrumpHunt](https://petrus.itch.io/trumphunt)
-# Super Space Serpent SE 2019
+# Super Space Serpent SE 
+  ![sssseimage](https://usercontent1.hubstatic.com/14551224_f520.jpg)
+  * 2019
   * Xbox One / Windows 10 (ID@Xbox)
   * Single player
   * Modern retro Twinstick shooter
   * [Super Space Serpent SE](http://superspaceserpentsecondaryedition.eu/) 
   * [Windows / Xbox store](https://www.microsoft.com/en-us/p/super-space-serpent-se/9n07sjvjhbnv)
 # Perpetuum Mobile
+   ![pmimage](https://store-images.s-microsoft.com/image/apps.38917.13625011330892070.089bd21e-507c-4a9f-8dae-9c5a29af9b63.4266a644-8957-4dee-b6ca-7b17aef20cff?mode=crop&q=90&h=252&w=448)
   * 2018
   * Xbox One / Windows 10 ( Creators Program)
   * Infinite Flyer
   * Modern retro vector game
   * Soon in VR
   * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
+# Avoid
+  ![avimage](https://cdn.dbolical.com/videos/games/1/69/68936/12-5-2018_11-44-24_AM-v2svv2xf.mp4.jpg)
+  * 2014
+  * Gamejam
+  * Xbox One / Windows 10
+  * [https://www.microsoft.com/en-us/p/avoid-classic-edition/9nbnnxrvjn53](aimage)
 # Star Breaker
   ![sbi](https://store-images.s-microsoft.com/image/apps.11925.9007199266447818.dae56ad9-e8c4-44f2-ab54-bb7349d500d2.f63f5716-4d86-4be6-b388-e934f47b62c0?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
   * 2013
@@ -37,6 +48,6 @@ Here are the games i worked on.
   * [Ouya](https://gamefaqs.gamespot.com/ouya/737540-star-breaker)
   * [android](https://play.google.com/store/apps/details?id=com.perfectVictimEntertainment.starbreaker&hl=en)
   * [Windows store](https://www.microsoft.com/en-us/p/star-breaker/9wzdncrdmmxk?activetab=pivot:overviewtab)
- # Avoid
-
 # N-type Neon
+  ![n](https://media.indiedb.com/cache/images/games/1/26/25661/thumb_620x2000/screenshots_ntype_neon3.png)
+  * 2013
