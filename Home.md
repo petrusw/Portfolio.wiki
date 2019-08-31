@@ -2,7 +2,7 @@ Welcome to the Petrus-Games wiki!
 Here are the games i worked on.
 
 # Mecha.IO (with TeamSix) 2019
-  [https://img.itch.zone/aW1nLzI0NDM0OTkuanBn/original/Tumz0y.jpg](mIOImage)
+  ![https://img.itch.zone/aW1nLzI0NDM0OTkuanBn/original/Tumz0y.jpg](mIOImage)
   * Online Multiplayer 
   * Vr
   * Cross Platform
@@ -29,7 +29,7 @@ Here are the games i worked on.
   * Soon in VR
   * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
 # Star Breaker
-  [https://store-images.s-microsoft.com/image/apps.37849.9007199266447818.cd83c88d-aff8-4a75-9b64-d68ace5d1cb4.ad3b8ed5-c890-4fde-8398-9a9f6ce7829c?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg](starbimage)
+  ![https://store-images.s-microsoft.com/image/apps.37849.9007199266447818.cd83c88d-aff8-4a75-9b64-d68ace5d1cb4.ad3b8ed5-c890-4fde-8398-9a9f6ce7829c?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg](starbimage)
   * 2013
   * Windows store 8/8.1/10
   * Ouya
