@@ -9,6 +9,7 @@ Here are the games i worked on.
   * Cross Platform
   * Work in progress/Prototype
   * made in two weeks
+  * Engine => Unity
   * [MechaIO ](https://petrus.itch.io/mechaio) 
 # TrumpHunt (with F4) 
   ![thimage](https://img.itch.zone/aW1nLzIzNzYyNDYucG5n/original/ADmUiA.png)
@@ -16,6 +17,7 @@ Here are the games i worked on.
   * Gamejam game/prototype
   * ported to VR Google Cardboard
   * made in 2 days
+  * Engine => Unity
   * [TrumpHunt](https://petrus.itch.io/trumphunt)
 # Super Space Serpent SE 
   ![sssseimage](https://usercontent1.hubstatic.com/14551224_f520.jpg)
@@ -23,6 +25,7 @@ Here are the games i worked on.
   * Xbox One / Windows 10 (ID@Xbox)
   * Single player
   * Modern retro Twinstick shooter
+  * Engine => Unity
   * [Super Space Serpent SE](http://superspaceserpentsecondaryedition.eu/) 
   * [Windows / Xbox store](https://www.microsoft.com/en-us/p/super-space-serpent-se/9n07sjvjhbnv)
 # Perpetuum Mobile
@@ -32,27 +35,40 @@ Here are the games i worked on.
   * Infinite Flyer
   * Modern retro vector game
   * Soon in VR
+  * Engine => Unity
   * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
 # Super Space Serpent
   ![sssimage](https://gamefaqs.akamaized.net/screens/f/8/b/gfs_586596_1_1_mid.jpg)
   * 2015
   * Playstation Vita (ps mobile)
   * Modern retro twinstick shooter
+  * Engine => XNA/Monogame
 # Avoid
   ![avimage](https://cdn.dbolical.com/videos/games/1/69/68936/12-5-2018_11-44-24_AM-v2svv2xf.mp4.jpg)
   * 2014
   * Gamejam
   * Xbox One / Windows 10
-  [Avoid classic](https://www.microsoft.com/en-ie/p/avoid-classic-edition/9nbnnxrvjn53?activetab=pivot:overviewtab)
+  * Engine => XNA/Monogame
+  * [Avoid classic](https://www.microsoft.com/en-ie/p/avoid-classic-edition/9nbnnxrvjn53?activetab=pivot:overviewtab)
+# Tank Game
+  ![tankimage](http://ludumdare.com/compo/wp-content/compo2//342546/35015-shot0.png-eq-900-500.jpg)
+  * 2014
+  * Ldjam game
+  * Twinstick tank shooter
+  * [Tank Game LDjam](http://ludumdare.com/compo/ludum-dare-29/?action=preview&uid=35015)
 # Star Breaker
   ![sbi](https://store-images.s-microsoft.com/image/apps.11925.9007199266447818.dae56ad9-e8c4-44f2-ab54-bb7349d500d2.f63f5716-4d86-4be6-b388-e934f47b62c0?w=672&h=378&q=80&mode=letterbox&background=%23FFE4E4E4&format=jpg)
   * 2013
   * Windows store 8/8.1/10
   * Ouya
   * Android
+  * Engine => Game Maker Studio
   * [Ouya](https://gamefaqs.gamespot.com/ouya/737540-star-breaker)
   * [android](https://play.google.com/store/apps/details?id=com.perfectVictimEntertainment.starbreaker&hl=en)
   * [Windows store](https://www.microsoft.com/en-us/p/star-breaker/9wzdncrdmmxk?activetab=pivot:overviewtab)
 # N-type Neon
   ![n](https://media.indiedb.com/cache/images/games/1/26/25661/thumb_620x2000/screenshots_ntype_neon3.png)
   * 2013
+  * side scroller 
+  * first game i made
+  * Engine => Game Maker Studio
