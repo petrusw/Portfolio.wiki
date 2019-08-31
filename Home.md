@@ -1,5 +1,5 @@
 Welcome to the Petrus-Games wiki!
-Here are the games i worked on.
+Here are some of the games i worked on.
 
 # Mecha.IO (with TeamSix) 
   ![mechimage](https://img.itch.zone/aW1hZ2UvNDc1NzQzLzI0NDM0NjguanBn/347x500/v8%2FOaw.jpg)
