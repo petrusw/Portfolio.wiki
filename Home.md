@@ -70,6 +70,7 @@ Here are some of the games i worked on.
 # N-type Neon
   ![n](https://media.indiedb.com/cache/images/games/1/26/25661/thumb_620x2000/screenshots_ntype_neon3.png)
   * 2013
+  * Windows store 8/8.1/10
   * side scroller 
   * first game i made
   * Engine => Game Maker Studio
