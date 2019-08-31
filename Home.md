@@ -10,7 +10,7 @@ Here are the games i worked on.
   * made in two weeks
   * [MechaIO ](https://petrus.itch.io/mechaio) 
 # TrumpHunt (with F4) 2019
-  [https://img.itch.zone/aW1nLzIzNzYyMjkucG5n/105x83%23/Cf0kB3.png](thimage)
+  ![https://img.itch.zone/aW1nLzIzNzYyMjkucG5n/105x83%23/Cf0kB3.png](thimage)
   * Gamejam game/prototype
   * ported to VR Google Cardboard
   * made in 2 days
