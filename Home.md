@@ -2,6 +2,7 @@ Welcome to the Petrus-Games wiki!
 Here are the games i worked on.
 
 # Mecha.IO (with TeamSix) 2019
+  ![mechaioimage](https://img.itch.zone/aW1hZ2UvNDc1NzQzLzI0NDM0NjguanBn/347x500/v8%2FOaw.jpg)
   * Online Multiplayer 
   * Vr
   * Cross Platform
@@ -9,6 +10,7 @@ Here are the games i worked on.
   * made in two weeks
   * [MechaIO ](https://petrus.itch.io/mechaio) 
 # TrumpHunt (with F4) 2019
+  ![trumphimage](https://img.itch.zone/aW1nLzIzNzYyNDYucG5n/original/ADmUiA.png)
   * Gamejam game/prototype
   * ported to VR Google Cardboard
   * made in 2 days
