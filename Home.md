@@ -1,6 +1,12 @@
 Welcome to the Petrus-Games wiki!
 Here are some of the games i worked on.
 
+# Dungeon of Math Equation Quests
+   ![DoMEQ](https://unutilized-contact.000webhostapp.com/Unity%202019.1.4f1%20-%20init.unity%20-%20LolMathPlatformerGame%20-%20WebGL%20_DX11_%2030_11_2019%2013_01_34.png)
+  * 2019
+  * WebGL
+  * Serious game
+  * Engine => Unity
 # Mecha.IO (with TeamSix) 
   ![mechimage](https://img.itch.zone/aW1hZ2UvNDc1NzQzLzI0NDM0NjguanBn/347x500/v8%2FOaw.jpg)
   * 2019
