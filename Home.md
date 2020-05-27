@@ -51,9 +51,9 @@ Here are some of the games i worked on.
   * Engine => XNA/Monogame
 # Avoid
   ![avimage](https://cdn.dbolical.com/videos/games/1/69/68936/12-5-2018_11-44-24_AM-v2svv2xf.mp4.jpg)
-  * 2014
+  * 2014 / 2018
   * Gamejam
-  * Xbox One / Windows 10
+  * Windows Xp and up / Xbox One / Windows 10
   * Engine => XNA/Monogame
   * [Avoid classic](https://www.microsoft.com/en-ie/p/avoid-classic-edition/9nbnnxrvjn53?activetab=pivot:overviewtab)
 # Tank Game
