@@ -36,15 +36,15 @@ Here are some of the games i worked on.
   * [Windows / Xbox store](https://www.microsoft.com/en-us/p/super-space-serpent-se/9n07sjvjhbnv)
 # Perpetuum Mobile
    ![pmimage](https://store-images.s-microsoft.com/image/apps.38917.13625011330892070.089bd21e-507c-4a9f-8dae-9c5a29af9b63.4266a644-8957-4dee-b6ca-7b17aef20cff?mode=crop&q=90&h=252&w=448)
-  * 2018
-  * Xbox One / Windows 10 ( Creators Program)
+  * 2018 / 2020
+  * Xbox One / Windows 10 ( Creators Program)/ Oculus Rift Go Quest / Pico Neo  
   * Infinite Flyer
   * Modern retro vector game
-  * Soon in VR
+  * available in VR on oculus go/rift/quest and pico neo 
   * Engine => Unity
   * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
 # Super Space Serpent
-  ![sssimage](https://gamefaqs.akamaized.net/screens/f/8/b/gfs_586596_1_1_mid.jpg)
+  ![sssimage](https://gamefaqs1.cbsistatic.com/screen/full/8/3/5/491835.jpg)
   * 2015
   * Playstation Vita (ps mobile)
   * Modern retro twinstick shooter
