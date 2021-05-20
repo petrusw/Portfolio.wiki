@@ -1,6 +1,25 @@
 Welcome to the Petrus-Games wiki!
 Here are some of the games i worked on.
-
+# Super Space Serpent SE 
+  ![sssseimage](https://usercontent1.hubstatic.com/14551224_f520.jpg)
+  * 2019 / 2020 
+  * Xbox One / Windows 10 (ID@Xbox) / Nintendo Switch
+  * Single player
+  * Modern retro Twinstick shooter
+  * Engine => Unity
+  * [Super Space Serpent SE](http://superspaceserpentsecondaryedition.eu/) 
+  * [Windows / Xbox store](https://www.microsoft.com/en-us/p/super-space-serpent-se/9n07sjvjhbnv)
+  * [Nintendo Switch](https://www.nintendo.be/fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Super-Space-Serpent-Secondary-Edition-1879098.html)
+# Perpetuum Mobile
+   ![pmimage](https://store-images.s-microsoft.com/image/apps.38917.13625011330892070.089bd21e-507c-4a9f-8dae-9c5a29af9b63.4266a644-8957-4dee-b6ca-7b17aef20cff?mode=crop&q=90&h=252&w=448)
+  * 2018 / 2020 / 2021
+  * Xbox One / Windows 10 ( Creators Program)/ Oculus Rift Go Quest / Pico Neo  
+  * Infinite Flyer
+  * Modern retro vector game
+  * available in VR on oculus go/rift/quest and pico neo 
+  * Engine => Unity
+  * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
+  * [Oculus Quest](https://www.oculus.com/experiences/quest/5087094454698812/?locale=en_US)
 # Dungeon of Math Equation Quests
   ![DoMAQ](https://unutilized-contact.000webhostapp.com/DoMQRPE.png)
  * 2019
@@ -25,26 +44,7 @@ Here are some of the games i worked on.
   * made in 2 days
   * Engine => Unity
   * [TrumpHunt](https://petrus.itch.io/trumphunt)
-# Super Space Serpent SE 
-  ![sssseimage](https://usercontent1.hubstatic.com/14551224_f520.jpg)
-  * 2019 / 2020 
-  * Xbox One / Windows 10 (ID@Xbox) / Nintendo Switch
-  * Single player
-  * Modern retro Twinstick shooter
-  * Engine => Unity
-  * [Super Space Serpent SE](http://superspaceserpentsecondaryedition.eu/) 
-  * [Windows / Xbox store](https://www.microsoft.com/en-us/p/super-space-serpent-se/9n07sjvjhbnv)
-  * [Nintendo Switch](https://www.nintendo.be/fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Super-Space-Serpent-Secondary-Edition-1879098.html)
-# Perpetuum Mobile
-   ![pmimage](https://store-images.s-microsoft.com/image/apps.38917.13625011330892070.089bd21e-507c-4a9f-8dae-9c5a29af9b63.4266a644-8957-4dee-b6ca-7b17aef20cff?mode=crop&q=90&h=252&w=448)
-  * 2018 / 2020 / 2021
-  * Xbox One / Windows 10 ( Creators Program)/ Oculus Rift Go Quest / Pico Neo  
-  * Infinite Flyer
-  * Modern retro vector game
-  * available in VR on oculus go/rift/quest and pico neo 
-  * Engine => Unity
-  * [Xbox / windows Store](https://www.microsoft.com/en-us/p/perpetuum-mobile/9nhr8m9mqk33)
-  * [Oculus Quest](https://www.oculus.com/experiences/quest/5087094454698812/?locale=en_US)
+
 # Super Space Serpent
   ![sssimage](https://gamefaqs1.cbsistatic.com/screen/full/8/3/5/491835.jpg)
   * 2015
